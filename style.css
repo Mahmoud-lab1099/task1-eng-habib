@@ -1,0 +1,65 @@
+
+*{
+    box-sizing: border-box;
+}
+
+.card {
+background-color: white;
+padding: 5px;
+margin:20px 10px ;
+border: 1px solid blue;
+
+}
+.card-img-top{
+    width: 90%;         
+    height: 180px;
+    object-fit: contain;
+}
+.category {
+width: 120px;
+font-size: 14px;
+text-align: center;
+color: blue;
+background-color: rgb(196, 186, 250);
+border-radius: 15px 15px;
+padding: 5px;
+}
+.description {
+    font-size: 14px;
+    color: rgb(133, 131, 131);
+    font-weight: 500;
+}
+.priceRating {
+    display: flex;
+    justify-content: space-between;
+}
+.price {
+    font-size: 20px;
+    color: rgb(3, 99, 3);
+    font-weight: 600;
+}
+.rate {
+    width: 150px;
+    font-size: 14px;
+    text-align: center;
+    background-color: rgb(241, 210, 189);
+    border-radius: 15px 15px;
+    padding: 6px;
+}
+.fa-star {
+    font-size: 11px; 
+    margin-right: 2px;
+}
+.buttons {
+    padding: 10px 10px;
+    gap: 20px;
+}
+.addToCard {
+    background-color: green;
+    color: white;
+    border: 1px solid none;
+    border-radius: 15px 15px;
+    text-decoration: none;
+    padding: 8px 95px;
+    text-align: center;
+}
